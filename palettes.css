@@ -1,0 +1,100 @@
+/* Kit palettes web — variables CSS par palette.
+   Usage : ajouter la classe de la palette sur <body> ou :root,
+   par exemple <body class="palette-patate-douce">, puis utiliser
+   var(--fond), var(--texte), var(--accent), var(--bouton), var(--bouton-texte).
+   Rôles : fond 60 %, texte/structure 30 %, accent/bouton 10 %. */
+
+/* Patate douce — Chaleureux, gourmand, parfait pour convertir */
+.palette-patate-douce {
+  --accent: #4E8A3C;
+  --bouton: #F28C28;
+  --bouton-texte: #2B1608;
+  --fond: #F9E4C8;
+  --texte: #8B3A2B;
+}
+
+/* Aubergine — Premium, élégant, confiance */
+.palette-aubergine {
+  --accent: #4A7C3A;
+  --bouton: #6C3A7A;
+  --bouton-texte: #FFFFFF;
+  --fond: #F2EBD3;
+  --texte: #3D1F4E;
+}
+
+/* Brocoli — Frais, naturel, santé */
+.palette-brocoli {
+  --accent: #9ACD7A;
+  --bouton: #2F6F3E;
+  --bouton-texte: #FFFFFF;
+  --fond: #DDEFD3;
+  --texte: #1E4D2B;
+}
+
+/* Courgette — Léger, moderne, lumineux */
+.palette-courgette {
+  --accent: #B7E4C7;
+  --bouton: #F4A300;
+  --bouton-texte: #0F2E1F;
+  --fond: #F1F7E8;
+  --texte: #2D6A4F;
+}
+
+/* Balancia — Tech / startup, sérieux et frais */
+.palette-balancia {
+  --accent: #30DC97;
+  --bouton: #30DC97;
+  --bouton-texte: #0B1640;
+  --fond: #FFFFFF;
+  --texte: #0B1640;
+}
+
+/* Vidal — Élégant, vin / haut de gamme */
+.palette-vidal {
+  --accent: #6B7A2E;
+  --bouton: #6B7A2E;
+  --bouton-texte: #FFFFFF;
+  --fond: #F3EBDD;
+  --texte: #5C142B;
+}
+
+/* Aurore — Santé / confiance */
+.palette-aurore {
+  --accent: #CFE6F5;
+  --bouton: #0F4C75;
+  --bouton-texte: #FFFFFF;
+  --fond: #FFFFFF;
+  --texte: #0F4C75;
+}
+
+/* Sable doré — Terreux premium */
+.palette-sable-dore {
+  --accent: #C8872B;
+  --bouton: #4D3328;
+  --bouton-texte: #F8EBD5;
+  --fond: #F8EBD5;
+  --texte: #2D3526;
+}
+
+/* Ciel & cacao — Frais et doux */
+.palette-ciel-cacao {
+  --accent: #6089C9;
+  --bouton: #462E25;
+  --bouton-texte: #F7ECE6;
+  --fond: #F7ECE6;
+  --texte: #462E25;
+}
+
+/* Forêt nature — Inspirée nature, esprit proche des palettes légumes */
+.palette-foret-nature {
+  --accent: #99986A;
+  --bouton: #B2501F;
+  --bouton-texte: #FFFFFF;
+  --fond: #D8C7B0;
+  --texte: #2A4937;
+}
+
+/* Exemple d'utilisation */
+body { background: var(--fond); color: var(--texte); }
+.bouton { background: var(--bouton); color: var(--bouton-texte); }
+.accent { color: var(--accent); }
