@@ -396,7 +396,7 @@
       <header class="intro">
         <h1>Kit palettes <em>web</em></h1>
         <p class="lede">
-          Dix ambiances prêtes à appliquer à un site&nbsp;: les quatre palettes légumes d'origine,
+          Quatorze ambiances prêtes à appliquer à un site&nbsp;: les quatre palettes légumes d'origine,
           plus six nouvelles inspirations repérées sur Facebook et Instagram. Pour chacune&nbsp;: un aperçu en situation,
           les codes hex à copier d'un toucher, les contrastes vérifiés et les variables CSS à coller
           dans ton code. <strong>Choisis-en une, copie, colle&nbsp;: c'est en place.</strong>
@@ -437,7 +437,7 @@
         </div>
 
         <nav class="chips" id="chips" aria-label="Aller à une palette"></nav>
-        <p class="jump"><a href="#inspirations">↓&nbsp; Nouvelles inspirations Facebook &amp; Instagram — 6 palettes et 2 outils</a></p>
+        <p class="jump"><a href="#inspirations">↓&nbsp; Nouvelles inspirations Facebook &amp; Instagram — 10 palettes et 2 outils</a></p>
       </header>
 
       <main id="palettes"></main>
@@ -446,7 +446,7 @@
         <div class="section-head" id="inspirations">
           <h2 id="inspirations-titre">Nouvelles inspirations <em>Facebook &amp; Instagram</em></h2>
           <p>
-            Six palettes repérées sur les réseaux, rangées dans le même moule que les légumes&nbsp;:
+            Dix palettes repérées sur les réseaux, rangées dans le même moule que les légumes&nbsp;:
             fond 60&nbsp;%, structure et texte 30&nbsp;%, accent et bouton 10&nbsp;%, contrastes vérifiés
             et variables CSS prêtes à copier. Chaque carte renvoie à sa publication d'origine.
           </p>
@@ -486,7 +486,7 @@
           <i style="background:#0F4C75"></i><i style="background:#C8872B"></i>
           <i style="background:#6089C9"></i><i style="background:#B2501F"></i>
         </div>
-        <p>Dix palettes, un même principe&nbsp;: fond clair, texte foncé, un seul bouton qui attire l'œil.</p>
+        <p>Quatorze palettes, un même principe&nbsp;: fond clair, texte foncé, un seul bouton qui attire l'œil.</p>
       </footer>
     </div>
 
@@ -627,6 +627,62 @@
             { label: "Texte blanc sur bouton", value: 5.17, display: "5,17:1", verdict: "Lisible", ok: true }
           ],
           note: "Couleur bonus de la source : marron <b>#540A00</b>, à garder en réserve pour un pied de page ou des détails. L'accent mousse reste dans les 10 %."
+        }        ,
+        {
+          id: "oignon-rouge",
+          num: "11",
+          name: "Oignon rouge",
+          mood: "Doux et raffiné — pourpre, mauve et blanc rosé.",
+          fond: "#F7E6EE", texte: "#7B2D5B", accent: "#C08497", bouton: "#7B2D5B", boutonTexte: "#FFFFFF",
+          extras: [{ role: "Bonus source · brun racine", hex: "#8C6A4F" }],
+          source: { name: "Inès Mertens", platform: "Facebook", url: "https://facebook.com/reel/1167497509539931/" },
+          ratios: [
+            { label: "Texte sur fond", value: 7.39, display: "7,39:1", verdict: "Lisible", ok: true },
+            { label: "Texte blanc sur bouton", value: 8.87, display: "8,87:1", verdict: "Excellent", ok: true }
+          ],
+          note: "Brun racine <b>#8C6A4F</b> sur fond : <b>4,08:1</b>, titres seulement. Texte blanc sur mauve <b>#C08497</b> : <b>3,00:1</b>, à éviter."
+        },
+        {
+          id: "carotte",
+          num: "12",
+          name: "Carotte",
+          mood: "Énergique et gourmand — orange carotte, abricot et vert fanes.",
+          fond: "#FFB070", texte: "#543D2C", accent: "#3E8E3E", bouton: "#F57C1F", boutonTexte: "#2E1603",
+          extras: [{ role: "Source · terre", hex: "#6B4F3A" }],
+          source: { name: "Inès Mertens", platform: "Facebook", url: "https://facebook.com/reel/1167497509539931/" },
+          ratios: [
+            { label: "Texte adapté sur fond", value: 5.62, display: "5,62:1", verdict: "Lisible", ok: true },
+            { label: "Texte du bouton sur orange", value: 6.32, display: "6,32:1", verdict: "Lisible", ok: true }
+          ],
+          note: "Terre source <b>#6B4F3A</b> sur abricot : <b>4,17:1</b>, insuffisant ; texte adapté <b>#543D2C</b>. Texte blanc sur orange : <b>2,70:1</b>, à éviter."
+        },
+        {
+          id: "potiron",
+          num: "13",
+          name: "Potiron",
+          mood: "Chaleureux et automnal — orange potiron, jaune et crème.",
+          fond: "#F3E7C9", texte: "#46611F", accent: "#F6B042", bouton: "#E86A17", boutonTexte: "#2E1503",
+          extras: [{ role: "Source · vert tige", hex: "#5A7D2A" }],
+          source: { name: "Inès Mertens", platform: "Facebook", url: "https://facebook.com/reel/1167497509539931/" },
+          ratios: [
+            { label: "Texte adapté sur fond", value: 5.71, display: "5,71:1", verdict: "Lisible", ok: true },
+            { label: "Texte du bouton sur orange", value: 5.31, display: "5,31:1", verdict: "Lisible", ok: true }
+          ],
+          note: "Vert tige source <b>#5A7D2A</b> sur crème : <b>3,88:1</b>, insuffisant ; texte adapté <b>#46611F</b>. Texte blanc sur orange : <b>3,23:1</b>, à éviter."
+        },
+        {
+          id: "mais",
+          num: "14",
+          name: "Maïs",
+          mood: "Solaire et lumineux — jaune maïs, crème et vert feuilles.",
+          fond: "#FFF4C2", texte: "#3F612E", accent: "#6A994E", bouton: "#F9C80E", boutonTexte: "#2E2403",
+          extras: [{ role: "Bonus source · paille", hex: "#C9A66B" }],
+          source: { name: "Inès Mertens", platform: "Facebook", url: "https://facebook.com/reel/1167497509539931/" },
+          ratios: [
+            { label: "Texte adapté sur fond", value: 6.41, display: "6,41:1", verdict: "Lisible", ok: true },
+            { label: "Texte du bouton sur jaune", value: 9.71, display: "9,71:1", verdict: "Excellent", ok: true }
+          ],
+          note: "Vert feuilles source <b>#6A994E</b> sur crème : <b>3,02:1</b>, insuffisant ; texte adapté <b>#3F612E</b>, vert source gardé en accent. Texte blanc sur jaune : <b>1,58:1</b>, à éviter."
         }
       ];
 

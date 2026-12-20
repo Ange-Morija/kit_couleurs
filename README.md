@@ -1,6 +1,6 @@
 # Kit palettes web
 
-10 palettes de couleurs prêtes pour un site web, avec rôles **60 / 30 / 10**, contrastes WCAG vérifiés et variables CSS copiables.
+14 palettes de couleurs prêtes pour un site web, avec rôles **60 / 30 / 10**, contrastes WCAG vérifiés et variables CSS copiables.
 
 ## Contenu
 
@@ -98,6 +98,38 @@ Sur les boutons vifs (orange, jaune, menthe), le texte blanc est souvent illisib
 - Note : Couleur bonus de la source : marron #540A00.
 - Source : https://www.instagram.com/p/Ddj3jBSHA6I/
 
+### Oignon rouge
+*Doux et raffiné, pourpre et blanc rosé*
+
+- Fond `#F7E6EE` · Texte `#7B2D5B` · Accent `#C08497` · Bouton `#7B2D5B` · Texte du bouton `#FFFFFF`
+- Contrastes : texte sur fond **7,39:1** · texte du bouton sur bouton **8,87:1**
+- Note : Couleurs source : pourpre #7B2D5B, mauve #C08497, blanc rosé #F7E6EE, brun racine #8C6A4F (4,08:1 sur fond, titres seulement). Texte blanc sur mauve : 3,00:1, à éviter.
+- Source : https://facebook.com/reel/1167497509539931/
+
+### Carotte
+*Énergique et gourmand, orange et vert fanes*
+
+- Fond `#FFB070` · Texte `#543D2C` · Accent `#3E8E3E` · Bouton `#F57C1F` · Texte du bouton `#2E1603`
+- Contrastes : texte sur fond **5,62:1** · texte du bouton sur bouton **6,32:1**
+- Note : Couleurs source : orange #F57C1F, abricot #FFB070, vert fanes #3E8E3E, terre #6B4F3A. Texte terre source sur abricot : 4,17:1, insuffisant ; texte adapté #543D2C (terre foncée). Texte blanc sur orange : 2,70:1, à éviter.
+- Source : https://facebook.com/reel/1167497509539931/
+
+### Potiron
+*Chaleureux et automnal, orange et crème*
+
+- Fond `#F3E7C9` · Texte `#46611F` · Accent `#F6B042` · Bouton `#E86A17` · Texte du bouton `#2E1503`
+- Contrastes : texte sur fond **5,71:1** · texte du bouton sur bouton **5,31:1**
+- Note : Couleurs source : orange potiron #E86A17, jaune chair #F6B042, crème graines #F3E7C9, vert tige #5A7D2A. Vert source sur crème : 3,88:1, insuffisant ; texte adapté #46611F (vert foncé). Texte blanc sur orange : 3,23:1, à éviter.
+- Source : https://facebook.com/reel/1167497509539931/
+
+### Maïs
+*Solaire et lumineux, jaune et crème*
+
+- Fond `#FFF4C2` · Texte `#3F612E` · Accent `#6A994E` · Bouton `#F9C80E` · Texte du bouton `#2E2403`
+- Contrastes : texte sur fond **6,41:1** · texte du bouton sur bouton **9,71:1**
+- Note : Couleurs source : jaune maïs #F9C80E, crème #FFF4C2, paille #C9A66B, vert feuilles #6A994E. Vert source sur crème : 3,02:1, insuffisant ; texte adapté #3F612E (vert foncé), vert source gardé en accent. Texte blanc sur jaune : 1,58:1, à éviter.
+- Source : https://facebook.com/reel/1167497509539931/
+
 ## Utilisation rapide
 
 ```html
@@ -119,4 +151,4 @@ Ou ouvrir `index.html` dans un navigateur et copier le bloc `:root` de la palett
 
 ## Origine
 
-Les 4 premières palettes (Patate douce, Aubergine, Brocoli, Courgette) viennent d'une vidéo d'Inès Mertens sur les palettes inspirées des légumes. Les 6 suivantes ont été repérées ensuite sur Facebook et Instagram, puis adaptées en rôles web avec contrastes vérifiés.
+Les 4 premières palettes (Patate douce, Aubergine, Brocoli, Courgette) viennent d'une vidéo d'Inès Mertens sur les palettes inspirées des légumes. Les 6 suivantes ont été repérées ensuite sur Facebook et Instagram. Les 4 dernières (Oignon rouge, Carotte, Potiron, Maïs) viennent d'une seconde vidéo d'Inès Mertens du 20 décembre 2026. Toutes sont adaptées en rôles web avec contrastes vérifiés ; quand une couleur source ne passe pas 4,5:1 en texte, la note indique la couleur adaptée.

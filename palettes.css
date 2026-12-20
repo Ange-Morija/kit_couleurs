@@ -94,6 +94,42 @@
   --texte: #2A4937;
 }
 
+/* Oignon rouge — Doux et raffiné, pourpre et blanc rosé */
+.palette-oignon-rouge {
+  --accent: #C08497;
+  --bouton: #7B2D5B;
+  --bouton-texte: #FFFFFF;
+  --fond: #F7E6EE;
+  --texte: #7B2D5B;
+}
+
+/* Carotte — Énergique et gourmand, orange et vert fanes */
+.palette-carotte {
+  --accent: #3E8E3E;
+  --bouton: #F57C1F;
+  --bouton-texte: #2E1603;
+  --fond: #FFB070;
+  --texte: #543D2C;
+}
+
+/* Potiron — Chaleureux et automnal, orange et crème */
+.palette-potiron {
+  --accent: #F6B042;
+  --bouton: #E86A17;
+  --bouton-texte: #2E1503;
+  --fond: #F3E7C9;
+  --texte: #46611F;
+}
+
+/* Maïs — Solaire et lumineux, jaune et crème */
+.palette-mais {
+  --accent: #6A994E;
+  --bouton: #F9C80E;
+  --bouton-texte: #2E2403;
+  --fond: #FFF4C2;
+  --texte: #3F612E;
+}
+
 /* Exemple d'utilisation */
 body { background: var(--fond); color: var(--texte); }
 .bouton { background: var(--bouton); color: var(--bouton-texte); }

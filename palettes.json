@@ -1,1 +1,275 @@
-{"description":"10 palettes de couleurs prêtes pour un site web, avec rôles 60/30/10, contrastes WCAG vérifiés et variables CSS copiables.","name":"Kit palettes web","palettes":[{"colors":{"accent":"#4E8A3C","bouton":"#F28C28","bouton-texte":"#2B1608","fond":"#F9E4C8","texte":"#8B3A2B"},"contrast":{"bouton_texte_sur_bouton":7.01,"texte_sur_fond":6.19},"id":"patate-douce","mood":"Chaleureux, gourmand, parfait pour convertir","name":"Patate douce","note":"Texte blanc sur le bouton orange : 2,45:1, à éviter.","source":"https://facebook.com/reel/4551056421889359/"},{"colors":{"accent":"#4A7C3A","bouton":"#6C3A7A","bouton-texte":"#FFFFFF","fond":"#F2EBD3","texte":"#3D1F4E"},"contrast":{"bouton_texte_sur_bouton":8.32,"texte_sur_fond":11.7},"id":"aubergine","mood":"Premium, élégant, confiance","name":"Aubergine","source":"https://facebook.com/reel/4551056421889359/"},{"colors":{"accent":"#9ACD7A","bouton":"#2F6F3E","bouton-texte":"#FFFFFF","fond":"#DDEFD3","texte":"#1E4D2B"},"contrast":{"bouton_texte_sur_bouton":6.06,"texte_sur_fond":8.07},"id":"brocoli","mood":"Frais, naturel, santé","name":"Brocoli","note":"L'accent vert tendre est décoratif seulement, jamais pour du texte.","source":"https://facebook.com/reel/4551056421889359/"},{"colors":{"accent":"#B7E4C7","bouton":"#F4A300","bouton-texte":"#0F2E1F","fond":"#F1F7E8","texte":"#2D6A4F"},"contrast":{"bouton_texte_sur_bouton":7.05,"texte_sur_fond":5.85},"id":"courgette","mood":"Léger, moderne, lumineux","name":"Courgette","note":"Texte blanc sur le bouton jaune : 2,08:1, à éviter. L'accent est décoratif seulement.","source":"https://facebook.com/reel/4551056421889359/"},{"colors":{"accent":"#30DC97","bouton":"#30DC97","bouton-texte":"#0B1640","fond":"#FFFFFF","texte":"#0B1640"},"contrast":{"bouton_texte_sur_bouton":9.82,"texte_sur_fond":17.46},"id":"balancia","mood":"Tech / startup, sérieux et frais","name":"Balancia","note":"Texte blanc sur la menthe : 1,78:1, à éviter.","source":"https://www.facebook.com/reel/1465972472405244/"},{"colors":{"accent":"#6B7A2E","bouton":"#6B7A2E","bouton-texte":"#FFFFFF","fond":"#F3EBDD","texte":"#5C142B"},"contrast":{"bouton_texte_sur_bouton":4.72,"texte_sur_fond":11.16},"id":"vidal","mood":"Élégant, vin / haut de gamme","name":"Vidal","source":"https://www.facebook.com/reel/1127967489877340/"},{"colors":{"accent":"#CFE6F5","bouton":"#0F4C75","bouton-texte":"#FFFFFF","fond":"#FFFFFF","texte":"#0F4C75"},"contrast":{"bouton_texte_sur_bouton":9.09,"texte_sur_fond":9.09},"id":"aurore","mood":"Santé / confiance","name":"Aurore","note":"L'accent bleu ciel est décoratif / fonds de sections, pas pour du texte.","source":"https://www.facebook.com/reel/1465972472405244/"},{"colors":{"accent":"#C8872B","bouton":"#4D3328","bouton-texte":"#F8EBD5","fond":"#F8EBD5","texte":"#2D3526"},"contrast":{"bouton_texte_sur_bouton":9.8,"texte_sur_fond":10.82},"id":"sable-dore","mood":"Terreux premium","name":"Sable doré","note":"Couleur bonus de la source : sable doré #E0B96E. L'ambre en bouton avec texte foncé ne donne que 4,22:1, donc le bouton principal reste brun et l'ambre sert d'accent.","source":"https://www.facebook.com/permalink.php?story_fbid=pfbid0R7QqAzJLWJ7M8VQ45maquLFHZy4kxyJKsKDsHbNDfX8h9Tdrcv4TrF69TDQj5rikl&id=61589491050574"},{"colors":{"accent":"#6089C9","bouton":"#462E25","bouton-texte":"#F7ECE6","fond":"#F7ECE6","texte":"#462E25"},"contrast":{"bouton_texte_sur_bouton":10.78,"texte_sur_fond":10.78},"id":"ciel-cacao","mood":"Frais et doux","name":"Ciel & cacao","note":"Ni blanc (3,55:1) ni cacao (3,53:1) ne passent 4,5:1 sur le bleu ciel : bleu ciel en accent décoratif / grands éléments seulement.","source":"https://www.instagram.com/reel/DguikhAMiXk/"},{"colors":{"accent":"#99986A","bouton":"#B2501F","bouton-texte":"#FFFFFF","fond":"#D8C7B0","texte":"#2A4937"},"contrast":{"bouton_texte_sur_bouton":5.17,"texte_sur_fond":6.04},"id":"foret-nature","mood":"Inspirée nature, esprit proche des palettes légumes","name":"Forêt nature","note":"Couleur bonus de la source : marron #540A00.","source":"https://www.instagram.com/p/Ddj3jBSHA6I/"}],"roles":{"accent":"10 % — accents décoratifs et éléments mis en avant","bouton":"10 % — boutons d'action","bouton-texte":"texte posé sur le bouton, choisi pour passer le contraste 4,5:1","fond":"60 % — arrière-plan principal","texte":"30 % — titres, textes et structure"},"tools":[{"name":"realtimecolors.com","source":"https://www.facebook.com/reel/2966874903649703/","use":"Tester une palette en vrai sur une maquette de site"},{"name":"Khroma.co","source":"https://www.facebook.com/reel/907998322346205/","use":"Générer des duos de couleurs à partir de couleurs qu'on aime, alternative à Color Hunt et Coolors"}]}
+{
+  "description": "14 palettes de couleurs prêtes pour un site web, avec rôles 60/30/10, contrastes WCAG vérifiés et variables CSS copiables.",
+  "name": "Kit palettes web",
+  "palettes": [
+    {
+      "colors": {
+        "accent": "#4E8A3C",
+        "bouton": "#F28C28",
+        "bouton-texte": "#2B1608",
+        "fond": "#F9E4C8",
+        "texte": "#8B3A2B"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 7.01,
+        "texte_sur_fond": 6.19
+      },
+      "id": "patate-douce",
+      "mood": "Chaleureux, gourmand, parfait pour convertir",
+      "name": "Patate douce",
+      "note": "Texte blanc sur le bouton orange : 2,45:1, à éviter.",
+      "source": "https://facebook.com/reel/4551056421889359/"
+    },
+    {
+      "colors": {
+        "accent": "#4A7C3A",
+        "bouton": "#6C3A7A",
+        "bouton-texte": "#FFFFFF",
+        "fond": "#F2EBD3",
+        "texte": "#3D1F4E"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 8.32,
+        "texte_sur_fond": 11.7
+      },
+      "id": "aubergine",
+      "mood": "Premium, élégant, confiance",
+      "name": "Aubergine",
+      "source": "https://facebook.com/reel/4551056421889359/"
+    },
+    {
+      "colors": {
+        "accent": "#9ACD7A",
+        "bouton": "#2F6F3E",
+        "bouton-texte": "#FFFFFF",
+        "fond": "#DDEFD3",
+        "texte": "#1E4D2B"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 6.06,
+        "texte_sur_fond": 8.07
+      },
+      "id": "brocoli",
+      "mood": "Frais, naturel, santé",
+      "name": "Brocoli",
+      "note": "L'accent vert tendre est décoratif seulement, jamais pour du texte.",
+      "source": "https://facebook.com/reel/4551056421889359/"
+    },
+    {
+      "colors": {
+        "accent": "#B7E4C7",
+        "bouton": "#F4A300",
+        "bouton-texte": "#0F2E1F",
+        "fond": "#F1F7E8",
+        "texte": "#2D6A4F"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 7.05,
+        "texte_sur_fond": 5.85
+      },
+      "id": "courgette",
+      "mood": "Léger, moderne, lumineux",
+      "name": "Courgette",
+      "note": "Texte blanc sur le bouton jaune : 2,08:1, à éviter. L'accent est décoratif seulement.",
+      "source": "https://facebook.com/reel/4551056421889359/"
+    },
+    {
+      "colors": {
+        "accent": "#30DC97",
+        "bouton": "#30DC97",
+        "bouton-texte": "#0B1640",
+        "fond": "#FFFFFF",
+        "texte": "#0B1640"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 9.82,
+        "texte_sur_fond": 17.46
+      },
+      "id": "balancia",
+      "mood": "Tech / startup, sérieux et frais",
+      "name": "Balancia",
+      "note": "Texte blanc sur la menthe : 1,78:1, à éviter.",
+      "source": "https://www.facebook.com/reel/1465972472405244/"
+    },
+    {
+      "colors": {
+        "accent": "#6B7A2E",
+        "bouton": "#6B7A2E",
+        "bouton-texte": "#FFFFFF",
+        "fond": "#F3EBDD",
+        "texte": "#5C142B"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 4.72,
+        "texte_sur_fond": 11.16
+      },
+      "id": "vidal",
+      "mood": "Élégant, vin / haut de gamme",
+      "name": "Vidal",
+      "source": "https://www.facebook.com/reel/1127967489877340/"
+    },
+    {
+      "colors": {
+        "accent": "#CFE6F5",
+        "bouton": "#0F4C75",
+        "bouton-texte": "#FFFFFF",
+        "fond": "#FFFFFF",
+        "texte": "#0F4C75"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 9.09,
+        "texte_sur_fond": 9.09
+      },
+      "id": "aurore",
+      "mood": "Santé / confiance",
+      "name": "Aurore",
+      "note": "L'accent bleu ciel est décoratif / fonds de sections, pas pour du texte.",
+      "source": "https://www.facebook.com/reel/1465972472405244/"
+    },
+    {
+      "colors": {
+        "accent": "#C8872B",
+        "bouton": "#4D3328",
+        "bouton-texte": "#F8EBD5",
+        "fond": "#F8EBD5",
+        "texte": "#2D3526"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 9.8,
+        "texte_sur_fond": 10.82
+      },
+      "id": "sable-dore",
+      "mood": "Terreux premium",
+      "name": "Sable doré",
+      "note": "Couleur bonus de la source : sable doré #E0B96E. L'ambre en bouton avec texte foncé ne donne que 4,22:1, donc le bouton principal reste brun et l'ambre sert d'accent.",
+      "source": "https://www.facebook.com/permalink.php?story_fbid=pfbid0R7QqAzJLWJ7M8VQ45maquLFHZy4kxyJKsKDsHbNDfX8h9Tdrcv4TrF69TDQj5rikl&id=61589491050574"
+    },
+    {
+      "colors": {
+        "accent": "#6089C9",
+        "bouton": "#462E25",
+        "bouton-texte": "#F7ECE6",
+        "fond": "#F7ECE6",
+        "texte": "#462E25"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 10.78,
+        "texte_sur_fond": 10.78
+      },
+      "id": "ciel-cacao",
+      "mood": "Frais et doux",
+      "name": "Ciel & cacao",
+      "note": "Ni blanc (3,55:1) ni cacao (3,53:1) ne passent 4,5:1 sur le bleu ciel : bleu ciel en accent décoratif / grands éléments seulement.",
+      "source": "https://www.instagram.com/reel/DguikhAMiXk/"
+    },
+    {
+      "colors": {
+        "accent": "#99986A",
+        "bouton": "#B2501F",
+        "bouton-texte": "#FFFFFF",
+        "fond": "#D8C7B0",
+        "texte": "#2A4937"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 5.17,
+        "texte_sur_fond": 6.04
+      },
+      "id": "foret-nature",
+      "mood": "Inspirée nature, esprit proche des palettes légumes",
+      "name": "Forêt nature",
+      "note": "Couleur bonus de la source : marron #540A00.",
+      "source": "https://www.instagram.com/p/Ddj3jBSHA6I/"
+    },
+    {
+      "id": "oignon-rouge",
+      "name": "Oignon rouge",
+      "mood": "Doux et raffiné, pourpre et blanc rosé",
+      "colors": {
+        "accent": "#C08497",
+        "bouton": "#7B2D5B",
+        "bouton-texte": "#FFFFFF",
+        "fond": "#F7E6EE",
+        "texte": "#7B2D5B"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 8.87,
+        "texte_sur_fond": 7.39
+      },
+      "note": "Couleurs source : pourpre #7B2D5B, mauve #C08497, blanc rosé #F7E6EE, brun racine #8C6A4F (4,08:1 sur fond, titres seulement). Texte blanc sur mauve : 3,00:1, à éviter.",
+      "source": "https://facebook.com/reel/1167497509539931/"
+    },
+    {
+      "id": "carotte",
+      "name": "Carotte",
+      "mood": "Énergique et gourmand, orange et vert fanes",
+      "colors": {
+        "accent": "#3E8E3E",
+        "bouton": "#F57C1F",
+        "bouton-texte": "#2E1603",
+        "fond": "#FFB070",
+        "texte": "#543D2C"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 6.32,
+        "texte_sur_fond": 5.62
+      },
+      "note": "Couleurs source : orange #F57C1F, abricot #FFB070, vert fanes #3E8E3E, terre #6B4F3A. Texte terre source sur abricot : 4,17:1, insuffisant ; texte adapté #543D2C (terre foncée). Texte blanc sur orange : 2,70:1, à éviter.",
+      "source": "https://facebook.com/reel/1167497509539931/"
+    },
+    {
+      "id": "potiron",
+      "name": "Potiron",
+      "mood": "Chaleureux et automnal, orange et crème",
+      "colors": {
+        "accent": "#F6B042",
+        "bouton": "#E86A17",
+        "bouton-texte": "#2E1503",
+        "fond": "#F3E7C9",
+        "texte": "#46611F"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 5.31,
+        "texte_sur_fond": 5.71
+      },
+      "note": "Couleurs source : orange potiron #E86A17, jaune chair #F6B042, crème graines #F3E7C9, vert tige #5A7D2A. Vert source sur crème : 3,88:1, insuffisant ; texte adapté #46611F (vert foncé). Texte blanc sur orange : 3,23:1, à éviter.",
+      "source": "https://facebook.com/reel/1167497509539931/"
+    },
+    {
+      "id": "mais",
+      "name": "Maïs",
+      "mood": "Solaire et lumineux, jaune et crème",
+      "colors": {
+        "accent": "#6A994E",
+        "bouton": "#F9C80E",
+        "bouton-texte": "#2E2403",
+        "fond": "#FFF4C2",
+        "texte": "#3F612E"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 9.71,
+        "texte_sur_fond": 6.41
+      },
+      "note": "Couleurs source : jaune maïs #F9C80E, crème #FFF4C2, paille #C9A66B, vert feuilles #6A994E. Vert source sur crème : 3,02:1, insuffisant ; texte adapté #3F612E (vert foncé), vert source gardé en accent. Texte blanc sur jaune : 1,58:1, à éviter.",
+      "source": "https://facebook.com/reel/1167497509539931/"
+    }
+  ],
+  "roles": {
+    "accent": "10 % — accents décoratifs et éléments mis en avant",
+    "bouton": "10 % — boutons d'action",
+    "bouton-texte": "texte posé sur le bouton, choisi pour passer le contraste 4,5:1",
+    "fond": "60 % — arrière-plan principal",
+    "texte": "30 % — titres, textes et structure"
+  },
+  "tools": [
+    {
+      "name": "realtimecolors.com",
+      "source": "https://www.facebook.com/reel/2966874903649703/",
+      "use": "Tester une palette en vrai sur une maquette de site"
+    },
+    {
+      "name": "Khroma.co",
+      "source": "https://www.facebook.com/reel/907998322346205/",
+      "use": "Générer des duos de couleurs à partir de couleurs qu'on aime, alternative à Color Hunt et Coolors"
+    }
+  ]
+}
