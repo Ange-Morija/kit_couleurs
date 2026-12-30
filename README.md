@@ -9,6 +9,9 @@
 - `index.html` — page de démonstration autonome : aperçus de site pour chaque palette, codes hex copiables au toucher, jauges de contraste et bouton « Copier les variables CSS ».
 - `palettes.css` — variables CSS par palette (`.palette-patate-douce`, `.palette-balancia`, …).
 - `palettes.json` — les mêmes données en JSON : couleurs, rôles, contrastes, notes et sources.
+- `favicon.svg`, `og-image.svg`, `site.webmanifest`, `robots.txt`, `sitemap.xml` — icône, image de partage et fichiers standards du site.
+
+Le site est responsive (mobile d'abord, testé de 320 à 1440 px, aucun débordement horizontal), accessible (HTML sémantique, focus visibles, cibles tactiles ≥ 44 px, `prefers-reduced-motion`, thème clair/sombre) et sans framework : un seul fichier HTML, polices en `display=swap`.
 
 ## La règle 60 – 30 – 10
 

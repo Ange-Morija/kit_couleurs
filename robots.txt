@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ange-morija.github.io/kit_couleurs/sitemap.xml

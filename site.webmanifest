@@ -1,0 +1,12 @@
+{
+  "name": "Kit palettes web",
+  "short_name": "Palettes",
+  "description": "20 palettes de couleurs prêtes pour un site web, contrastes WCAG vérifiés et variables CSS à copier.",
+  "lang": "fr",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#e7ebe2",
+  "theme_color": "#e7ebe2",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
