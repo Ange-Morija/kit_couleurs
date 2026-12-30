@@ -13,6 +13,8 @@
 
 Le site est responsive (mobile d'abord, testé de 320 à 1440 px, aucun débordement horizontal), accessible (HTML sémantique, focus visibles, cibles tactiles ≥ 44 px, `prefers-reduced-motion`, thème clair/sombre) et sans framework : un seul fichier HTML, polices en `display=swap`.
 
+Navigation et repères : barre de navigation fixe avec liens d'ancre vers les sections (Légumes, Inspirations, Outils, Conseils, Deux couleurs + accent), section active repérée au scroll, menu mobile, barre de progression de lecture et retour en haut. Recherche de palette par nom ou code hex (raccourci `/`), filtres par ambiance (fond clair/sombre, tons chauds/froids) avec compteur de résultats, lien direct partageable par palette (bouton `#` sur chaque carte, copie l'URL), bascule thème clair/sombre mémorisée localement en plus de `prefers-color-scheme`, et pied de page complet (sections, repo, données, sources, date de mise à jour).
+
 ## La règle 60 – 30 – 10
 
 - **60 % fond** : la couleur la plus claire, partout, pour que le site respire.
