@@ -1,0 +1,16 @@
+name: Vérifier le kit
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Contrastes et fichiers générés
+        run: python3 scripts/build.py --check

@@ -1,190 +1,183 @@
-/* Kit palettes web — variables CSS par palette.
-   Usage : ajouter la classe de la palette sur <body> ou :root,
-   par exemple <body class="palette-patate-douce">, puis utiliser
-   var(--fond), var(--texte), var(--accent), var(--bouton), var(--bouton-texte).
-   Rôles : fond 60 %, texte/structure 30 %, accent/bouton 10 %. */
+/* Kit palettes web. Fichier généré par scripts/build.py : modifier data/palettes.json.
+   Usage : <body class="palette-aubergine">, puis var(--fond), var(--texte), var(--accent),
+   var(--bouton), var(--bouton-texte). Rôles : fond 60 %, texte 30 %, accent et bouton 10 %. */
 
-/* Patate douce — Chaleureux, gourmand, parfait pour convertir */
+/* Patate douce : Chaleureux, gourmand, parfait pour convertir */
 .palette-patate-douce {
+  --fond: #F9E4C8;
+  --texte: #8B3A2B;
   --accent: #4E8A3C;
   --bouton: #F28C28;
   --bouton-texte: #2B1608;
-  --fond: #F9E4C8;
-  --texte: #8B3A2B;
 }
 
-/* Aubergine — Premium, élégant, confiance */
+/* Aubergine : Premium, élégant, confiance */
 .palette-aubergine {
+  --fond: #F2EBD3;
+  --texte: #3D1F4E;
   --accent: #4A7C3A;
   --bouton: #6C3A7A;
   --bouton-texte: #FFFFFF;
-  --fond: #F2EBD3;
-  --texte: #3D1F4E;
 }
 
-/* Brocoli — Frais, naturel, santé */
+/* Brocoli : Frais, naturel, santé */
 .palette-brocoli {
+  --fond: #DDEFD3;
+  --texte: #1E4D2B;
   --accent: #9ACD7A;
   --bouton: #2F6F3E;
   --bouton-texte: #FFFFFF;
-  --fond: #DDEFD3;
-  --texte: #1E4D2B;
 }
 
-/* Courgette — Léger, moderne, lumineux */
+/* Courgette : Léger, moderne, lumineux */
 .palette-courgette {
+  --fond: #F1F7E8;
+  --texte: #2D6A4F;
   --accent: #B7E4C7;
   --bouton: #F4A300;
   --bouton-texte: #0F2E1F;
-  --fond: #F1F7E8;
-  --texte: #2D6A4F;
 }
 
-/* Balancia — Tech / startup, sérieux et frais */
+/* Balancia : Tech / startup, sérieux et frais */
 .palette-balancia {
+  --fond: #FFFFFF;
+  --texte: #0B1640;
   --accent: #30DC97;
   --bouton: #30DC97;
   --bouton-texte: #0B1640;
-  --fond: #FFFFFF;
-  --texte: #0B1640;
 }
 
-/* Vidal — Élégant, vin / haut de gamme */
+/* Vidal : Élégant, vin / haut de gamme */
 .palette-vidal {
+  --fond: #F3EBDD;
+  --texte: #5C142B;
   --accent: #6B7A2E;
   --bouton: #6B7A2E;
   --bouton-texte: #FFFFFF;
-  --fond: #F3EBDD;
-  --texte: #5C142B;
 }
 
-/* Aurore — Santé / confiance */
+/* Aurore : Santé / confiance */
 .palette-aurore {
+  --fond: #FFFFFF;
+  --texte: #0F4C75;
   --accent: #CFE6F5;
   --bouton: #0F4C75;
   --bouton-texte: #FFFFFF;
-  --fond: #FFFFFF;
-  --texte: #0F4C75;
 }
 
-/* Sable doré — Terreux premium */
+/* Sable doré : Terreux premium */
 .palette-sable-dore {
+  --fond: #F8EBD5;
+  --texte: #2D3526;
   --accent: #C8872B;
   --bouton: #4D3328;
   --bouton-texte: #F8EBD5;
-  --fond: #F8EBD5;
-  --texte: #2D3526;
 }
 
-/* Ciel & cacao — Frais et doux */
+/* Ciel & cacao : Frais et doux */
 .palette-ciel-cacao {
+  --fond: #F7ECE6;
+  --texte: #462E25;
   --accent: #6089C9;
   --bouton: #462E25;
   --bouton-texte: #F7ECE6;
-  --fond: #F7ECE6;
-  --texte: #462E25;
 }
 
-/* Forêt nature — Inspirée nature, esprit proche des palettes légumes */
+/* Forêt nature : Inspirée nature, esprit proche des palettes légumes */
 .palette-foret-nature {
+  --fond: #D8C7B0;
+  --texte: #2A4937;
   --accent: #99986A;
   --bouton: #B2501F;
   --bouton-texte: #FFFFFF;
-  --fond: #D8C7B0;
-  --texte: #2A4937;
 }
 
-/* Oignon rouge — Doux et raffiné, pourpre et blanc rosé */
+/* Oignon rouge : Doux et raffiné, pourpre et blanc rosé */
 .palette-oignon-rouge {
+  --fond: #F7E6EE;
+  --texte: #7B2D5B;
   --accent: #C08497;
   --bouton: #7B2D5B;
   --bouton-texte: #FFFFFF;
-  --fond: #F7E6EE;
-  --texte: #7B2D5B;
 }
 
-/* Carotte — Énergique et gourmand, orange et vert fanes */
+/* Carotte : Énergique et gourmand, orange et vert fanes */
 .palette-carotte {
+  --fond: #FFB070;
+  --texte: #543D2C;
   --accent: #3E8E3E;
   --bouton: #F57C1F;
   --bouton-texte: #2E1603;
-  --fond: #FFB070;
-  --texte: #543D2C;
 }
 
-/* Potiron — Chaleureux et automnal, orange et crème */
+/* Potiron : Chaleureux et automnal, orange et crème */
 .palette-potiron {
+  --fond: #F3E7C9;
+  --texte: #46611F;
   --accent: #F6B042;
   --bouton: #E86A17;
   --bouton-texte: #2E1503;
-  --fond: #F3E7C9;
-  --texte: #46611F;
 }
 
-/* Maïs — Solaire et lumineux, jaune et crème */
+/* Maïs : Solaire et lumineux, jaune et crème */
 .palette-mais {
+  --fond: #FFF4C2;
+  --texte: #3F612E;
   --accent: #6A994E;
   --bouton: #F9C80E;
   --bouton-texte: #2E2403;
-  --fond: #FFF4C2;
-  --texte: #3F612E;
 }
 
-/* Veltro espresso — Éditorial et calme, crème et vert sapin, accent tomate */
+/* Veltro espresso : Éditorial et calme, crème et vert sapin, accent tomate */
 .palette-veltro-espresso {
+  --fond: #EEE2CB;
+  --texte: #1B4532;
   --accent: #EE4129;
   --bouton: #EE4129;
   --bouton-texte: #2B0D08;
-  --fond: #EEE2CB;
-  --texte: #1B4532;
 }
 
-/* Aether nuit — Thème sombre, prune et soie titane, accent ambre */
+/* Aether nuit : Thème sombre, prune et soie titane, accent ambre */
 .palette-aether-nuit {
+  --fond: #2B1C33;
+  --texte: #D9D3CC;
   --accent: #FF8C12;
   --bouton: #FF8C12;
   --bouton-texte: #1C1005;
-  --fond: #2B1C33;
-  --texte: #D9D3CC;
 }
 
-/* Kinetix volt — Sportif et électrique, lavande et indigo, accent volt */
+/* Kinetix volt : Sportif et électrique, lavande et indigo, accent volt */
 .palette-kinetix-volt {
+  --fond: #8E7FE3;
+  --texte: #1E1830;
   --accent: #C6FF24;
   --bouton: #C6FF24;
   --bouton-texte: #1E1830;
-  --fond: #8E7FE3;
-  --texte: #1E1830;
 }
 
-/* Polar racing — Léger comme l’air, blanc polaire et bleu glacier, accent rouge racing */
+/* Polar racing : Léger comme l’air, blanc polaire et bleu glacier, accent rouge racing */
 .palette-polar-racing {
+  --fond: #F1F3F4;
+  --texte: #16324A;
   --accent: #9CC6E0;
   --bouton: #E4002B;
   --bouton-texte: #FFFFFF;
-  --fond: #F1F3F4;
-  --texte: #16324A;
 }
 
-/* Désert signal — Rude et tout-terrain, sable et olive, accent jaune signal */
+/* Désert signal : Rude et tout-terrain, sable et olive, accent jaune signal */
 .palette-desert-signal {
+  --fond: #D8C3A0;
+  --texte: #45482C;
   --accent: #5B5E3C;
   --bouton: #FFD21F;
   --bouton-texte: #2E2403;
-  --fond: #D8C3A0;
-  --texte: #45482C;
 }
 
-/* Tempête sécurité — Ferme et technique, gris tempête et noir mat, accent orange sécurité */
+/* Tempête sécurité : Ferme et technique, gris tempête et noir mat, accent orange sécurité */
 .palette-tempete-securite {
+  --fond: #5A6068;
+  --texte: #FFFFFF;
   --accent: #FF5F00;
   --bouton: #FF5F00;
   --bouton-texte: #1C1D20;
-  --fond: #5A6068;
-  --texte: #FFFFFF;
 }
-
-/* Exemple d'utilisation */
-body { background: var(--fond); color: var(--texte); }
-.bouton { background: var(--bouton); color: var(--bouton-texte); }
-.accent { color: var(--accent); }
