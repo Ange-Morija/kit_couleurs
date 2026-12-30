@@ -2,6 +2,8 @@
 
 20 palettes de couleurs prêtes pour un site web, avec rôles **60 / 30 / 10**, contrastes WCAG vérifiés et variables CSS copiables.
 
+**Site en ligne : https://ange-morija.github.io/kit_couleurs/** (GitHub Pages, déployé automatiquement à chaque push sur `main`).
+
 ## Contenu
 
 - `index.html` — page de démonstration autonome : aperçus de site pour chaque palette, codes hex copiables au toucher, jauges de contraste et bouton « Copier les variables CSS ».
