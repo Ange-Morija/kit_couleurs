@@ -1,6 +1,6 @@
 # Kit palettes web
 
-14 palettes de couleurs prêtes pour un site web, avec rôles **60 / 30 / 10**, contrastes WCAG vérifiés et variables CSS copiables.
+20 palettes de couleurs prêtes pour un site web, avec rôles **60 / 30 / 10**, contrastes WCAG vérifiés et variables CSS copiables.
 
 ## Contenu
 
@@ -130,6 +130,54 @@ Sur les boutons vifs (orange, jaune, menthe), le texte blanc est souvent illisib
 - Note : Couleurs source : jaune maïs #F9C80E, crème #FFF4C2, paille #C9A66B, vert feuilles #6A994E. Vert source sur crème : 3,02:1, insuffisant ; texte adapté #3F612E (vert foncé), vert source gardé en accent. Texte blanc sur jaune : 1,58:1, à éviter.
 - Source : https://facebook.com/reel/1167497509539931/
 
+### Veltro espresso
+*Éditorial et calme, crème et vert sapin, accent tomate*
+
+- Fond `#EEE2CB` · Texte `#1B4532` · Accent `#EE4129` · Bouton `#EE4129` · Texte du bouton `#2B0D08`
+- Contrastes : texte sur fond **8,42:1** · texte du bouton sur bouton **4,66:1**
+- Note : Source GoExpoose (60-30-10) : crème #EEE2CB, vert sapin #1B4532, rouge tomate #EE4129. Texte blanc sur tomate : 3,87:1, insuffisant ; texte du bouton adapté #2B0D08.
+- Source : https://www.facebook.com/reel/1693767308779380/
+
+### Aether nuit
+*Thème sombre, prune et soie titane, accent ambre*
+
+- Fond `#2B1C33` · Texte `#D9D3CC` · Accent `#FF8C12` · Bouton `#FF8C12` · Texte du bouton `#1C1005`
+- Contrastes : texte sur fond **10,74:1** · texte du bouton sur bouton **8,01:1**
+- Note : Source GoExpoose (60-30-10, thème sombre) : prune éclipse #2B1C33 en fond, soie titane #D9D3CC en texte, ambre #FF8C12 en accent. Texte blanc sur ambre : 2,33:1, à éviter.
+- Source : https://www.facebook.com/reel/1693767308779380/
+
+### Kinetix volt
+*Sportif et électrique, lavande et indigo, accent volt*
+
+- Fond `#8E7FE3` · Texte `#1E1830` · Accent `#C6FF24` · Bouton `#C6FF24` · Texte du bouton `#1E1830`
+- Contrastes : texte sur fond **5,12:1** · texte du bouton sur bouton **14,43:1**
+- Note : Source GoExpoose (60-30-10) : lavande électrique #8E7FE3, indigo nuit #1E1830, vert volt #C6FF24. Texte blanc sur volt : 1,18:1, à éviter ; l'indigo donne 14,43:1.
+- Source : https://www.facebook.com/reel/1693767308779380/
+
+### Polar racing
+*Léger comme l’air, blanc polaire et bleu glacier, accent rouge racing*
+
+- Fond `#F1F3F4` · Texte `#16324A` · Accent `#9CC6E0` · Bouton `#E4002B` · Texte du bouton `#FFFFFF`
+- Contrastes : texte sur fond **11,87:1** · texte du bouton sur bouton **4,85:1**
+- Note : Source GoExpoose (60-30-10) : blanc polaire #F1F3F4, bleu glacier #9CC6E0, rouge racing #E4002B. Le glacier ne passe pas en texte (1,63:1 sur fond) : texte adapté #16324A (glacier foncé), glacier gardé en accent décoratif.
+- Source : https://www.facebook.com/reel/1674630197338761/
+
+### Désert signal
+*Rude et tout-terrain, sable et olive, accent jaune signal*
+
+- Fond `#D8C3A0` · Texte `#45482C` · Accent `#5B5E3C` · Bouton `#FFD21F` · Texte du bouton `#2E2403`
+- Contrastes : texte sur fond **5,52:1** · texte du bouton sur bouton **10,58:1**
+- Note : Source GoExpoose (60-30-10) : sable désert #D8C3A0, vert olive #5B5E3C, jaune signal #FFD21F. Olive source sur sable : 3,93:1, insuffisant ; texte adapté #45482C (olive foncé), olive source gardé en accent. Texte blanc sur jaune : 1,45:1, à éviter.
+- Source : https://www.facebook.com/reel/1674630197338761/
+
+### Tempête sécurité
+*Ferme et technique, gris tempête et noir mat, accent orange sécurité*
+
+- Fond `#5A6068` · Texte `#FFFFFF` · Accent `#FF5F00` · Bouton `#FF5F00` · Texte du bouton `#1C1D20`
+- Contrastes : texte sur fond **6,35:1** · texte du bouton sur bouton **5,53:1**
+- Note : Source GoExpoose (60-30-10) : gris tempête #5A6068 en fond, noir mat #1C1D20, orange sécurité #FF5F00. Noir sur gris : 2,65:1, insuffisant en texte ; texte adapté blanc, noir mat gardé pour le texte du bouton. Texte blanc sur orange : 3,05:1, à éviter.
+- Source : https://www.facebook.com/reel/1674630197338761/
+
 ## Utilisation rapide
 
 ```html
@@ -149,6 +197,37 @@ Ou ouvrir `index.html` dans un navigateur et copier le bloc `:root` de la palett
 - **realtimecolors.com** — tester une palette en vrai sur une maquette de site. Source : https://www.facebook.com/reel/2966874903649703/
 - **Khroma.co** — générer des duos de couleurs à partir de couleurs qu'on aime, alternative à Color Hunt et Coolors. Source : https://www.facebook.com/reel/907998322346205/
 
+## Conseils design web — Melvin Prre
+
+Dans son reel du 27 décembre 2026, Melvin Prre liste 12 signes qu'un site « beau mais qui ne vend pas » fait fuir le visiteur. La même liste, inversée en checklist à cocher sur sa page :
+
+1. **Titre ciblé** — le titre dit clairement à qui tu t'adresses, pas un titre vague.
+2. **Cartes de fonctionnalités différenciées** — pas 3 ou 4 cartes copiées-collées de tes concurrents.
+3. **Sections pleines** — pas de section à moitié vide qui ne prouve rien.
+4. **Animations maîtrisées** — pas d'animations qui partent dans tous les sens.
+5. **Couleurs avec une direction artistique** — pas de couleurs fades sans intention (c'est là que les palettes de ce kit servent).
+6. **Icônes originales** — pas les icônes déjà vues sur mille sites.
+7. **Textes concrets** — pas de phrases bateau du type « propulser votre croissance ».
+8. **Témoignages crédibles** — avec photo et prénom, pas des témoignages qui sonnent faux.
+9. **Tableau d'offre lisible** — pas un tableau qui donne mal à la tête.
+10. **Démonstration du produit** — montrer le produit en action, pas seulement le décrire.
+11. **Client détaillé** — au moins un cas client raconté en détail.
+12. **Site rapide et fonctionnel** — pas un site cassé ou beaucoup trop lent.
+
+Source : Melvin Prre, https://www.facebook.com/reel/2126750147981233/ — checklist inversée à partir de sa liste de signes, sans ajout.
+
+## Deux couleurs + un accent
+
+Plusieurs reels envoyés par Ange le 30 décembre 2026 convergent sur le même principe, complémentaire du 60-30-10 : deux couleurs de base sobres posent l'ambiance, une troisième couleur d'accent vive arrête le regard et rend la marque mémorable. Combinaisons citées (noms de couleurs seulement, sans codes hex dans les sources) :
+
+- **Paysagisme** : vert + grès, accents vert citron ; **extensions de maison** : anthracite + crème, touche d'orange ; **détailling auto** : bleu marine + argent, un peu de violet ; **Pilates** : bordeaux + blanc chaud, rose vif (Ben Knell).
+- **Tech** : bleu nuit + bleu glace + bleu électrique, accent chartreuse ; **café** : brun caramel + lait d'avoine + rose fraise, accent olive ; **avocats** : sarcelle profond + bleu ardoise + pierre, accent orange brûlé ; **skincare** : terracotta + nude + doré, accent crème (A.Song Studio).
+- Rose + crème vanille, touche émeraude ; lin doux + bleu marine, rose bonbon ; bleu nuit + bleu glacier, rouge racing (Lena Loves ecom).
+- Rose + noir, accent vert = rétro ; bleu + bleu marine, accent rouge = esprit olympique ; bleu + marron, accent caramel = gourmand (Mertifact).
+- Sarcelle profond + sable, accent orange coucher de soleil ; graphite + argent, accent violet électrique ; bleu marine + glace, accent jaune néon (SmartDuke Technologies).
+
+Sources : https://www.facebook.com/reel/1169389812268631/ · https://www.facebook.com/reel/28750945154562459/ · https://www.facebook.com/reel/2674135593026875/ · https://www.facebook.com/reel/1548538217338836/ · https://www.facebook.com/reel/1567270841907480/
+
 ## Origine
 
-Les 4 premières palettes (Patate douce, Aubergine, Brocoli, Courgette) viennent d'une vidéo d'Inès Mertens sur les palettes inspirées des légumes. Les 6 suivantes ont été repérées ensuite sur Facebook et Instagram. Les 4 dernières (Oignon rouge, Carotte, Potiron, Maïs) viennent d'une seconde vidéo d'Inès Mertens du 20 décembre 2026. Toutes sont adaptées en rôles web avec contrastes vérifiés ; quand une couleur source ne passe pas 4,5:1 en texte, la note indique la couleur adaptée.
+Les 4 premières palettes (Patate douce, Aubergine, Brocoli, Courgette) viennent d'une vidéo d'Inès Mertens sur les palettes inspirées des légumes. Les 6 suivantes ont été repérées ensuite sur Facebook et Instagram. Les palettes 11 à 14 (Oignon rouge, Carotte, Potiron, Maïs) viennent d'une seconde vidéo d'Inès Mertens du 20 décembre 2026. Les 6 dernières (Veltro espresso, Aether nuit, Kinetix volt, Polar racing, Désert signal, Tempête sécurité) viennent de deux reels GoExpoose en 60-30-10 ajoutés le 30 décembre 2026, avec leurs codes hex d'origine. Toutes sont adaptées en rôles web avec contrastes vérifiés ; quand une couleur source ne passe pas 4,5:1 en texte, la note indique la couleur adaptée.

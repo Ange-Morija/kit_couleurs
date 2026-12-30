@@ -347,6 +347,17 @@
       .tool .tool-source { margin-top: 12px; font-size: 14.5px; }
       .tool .tool-source a { color: var(--ink); font-weight: 600; }
 
+      .conseils { margin-top: 44px; background: var(--panel); border: 1px solid var(--line);
+        border-radius: 28px; padding: 24px 20px 26px; box-shadow: var(--shadow); }
+      .conseils h2 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600;
+        font-size: clamp(32px, 8vw, 44px); line-height: 1.05; margin: 0; }
+      .conseils > p { color: var(--muted); margin: 8px 0 0; max-width: 42em; }
+      .conseils ol { margin: 18px 0 0; padding-left: 1.4em; display: grid; gap: 10px; }
+      .conseils li { color: var(--muted); font-size: 15.5px; }
+      .conseils li b { color: var(--ink); }
+      .conseils .tool-source { margin-top: 16px; font-size: 14.5px; color: var(--muted); }
+      .conseils .tool-source a { color: var(--ink); font-weight: 600; }
+
       footer.page {
         margin-top: 40px; text-align: center; color: var(--muted); font-size: 14.5px;
       }
@@ -396,8 +407,8 @@
       <header class="intro">
         <h1>Kit palettes <em>web</em></h1>
         <p class="lede">
-          Quatorze ambiances prêtes à appliquer à un site&nbsp;: les quatre palettes légumes d'origine,
-          plus six nouvelles inspirations repérées sur Facebook et Instagram. Pour chacune&nbsp;: un aperçu en situation,
+          Vingt ambiances prêtes à appliquer à un site&nbsp;: les quatre palettes légumes d'origine,
+          plus seize inspirations repérées sur Facebook et Instagram. Pour chacune&nbsp;: un aperçu en situation,
           les codes hex à copier d'un toucher, les contrastes vérifiés et les variables CSS à coller
           dans ton code. <strong>Choisis-en une, copie, colle&nbsp;: c'est en place.</strong>
         </p>
@@ -437,7 +448,7 @@
         </div>
 
         <nav class="chips" id="chips" aria-label="Aller à une palette"></nav>
-        <p class="jump"><a href="#inspirations">↓&nbsp; Nouvelles inspirations Facebook &amp; Instagram — 10 palettes et 2 outils</a></p>
+        <p class="jump"><a href="#inspirations">↓&nbsp; Nouvelles inspirations Facebook &amp; Instagram — 16 palettes et 2 outils</a></p>
       </header>
 
       <main id="palettes"></main>
@@ -446,7 +457,7 @@
         <div class="section-head" id="inspirations">
           <h2 id="inspirations-titre">Nouvelles inspirations <em>Facebook &amp; Instagram</em></h2>
           <p>
-            Dix palettes repérées sur les réseaux, rangées dans le même moule que les légumes&nbsp;:
+            Seize palettes repérées sur les réseaux, rangées dans le même moule que les légumes&nbsp;:
             fond 60&nbsp;%, structure et texte 30&nbsp;%, accent et bouton 10&nbsp;%, contrastes vérifiés
             et variables CSS prêtes à copier. Chaque carte renvoie à sa publication d'origine.
           </p>
@@ -476,6 +487,58 @@
             </article>
           </div>
         </aside>
+
+        <aside class="conseils" aria-labelledby="conseils-titre">
+          <h2 id="conseils-titre">Conseils design web — Melvin Prre</h2>
+          <p>
+            Dans son reel du 27 décembre 2026, Melvin Prre liste 12 signes qu'un site
+            « beau mais qui ne vend pas » fait fuir le visiteur. Voici la même liste
+            inversée en checklist à cocher sur ta page&nbsp;: si un point n'est pas coché,
+            c'est un doute de plus pour le visiteur.
+          </p>
+          <ol>
+            <li><b>Titre ciblé</b> — le titre dit clairement à qui tu t'adresses, pas un titre vague.</li>
+            <li><b>Cartes de fonctionnalités différenciées</b> — pas 3 ou 4 cartes copiées-collées de tes concurrents.</li>
+            <li><b>Sections pleines</b> — pas de section à moitié vide qui ne prouve rien.</li>
+            <li><b>Animations maîtrisées</b> — pas d'animations qui partent dans tous les sens.</li>
+            <li><b>Couleurs avec une direction artistique</b> — pas de couleurs fades sans intention (c'est là que les palettes de ce kit servent).</li>
+            <li><b>Icônes originales</b> — pas les icônes déjà vues sur mille sites.</li>
+            <li><b>Textes concrets</b> — pas de phrases bateau du type « propulser votre croissance ».</li>
+            <li><b>Témoignages crédibles</b> — avec photo et prénom, pas des témoignages qui sonnent faux.</li>
+            <li><b>Tableau d'offre lisible</b> — pas un tableau qui donne mal à la tête.</li>
+            <li><b>Démonstration du produit</b> — montrer le produit en action, pas seulement le décrire.</li>
+            <li><b>Client détaillé</b> — au moins un cas client raconté en détail.</li>
+            <li><b>Site rapide et fonctionnel</b> — pas un site cassé ou beaucoup trop lent.</li>
+          </ol>
+          <p class="tool-source">Source&nbsp;: Melvin Prre,
+            <a href="https://www.facebook.com/reel/2126750147981233/" target="_blank" rel="noopener noreferrer">reel Facebook du 27 décembre 2026&nbsp;↗</a>
+            — checklist inversée à partir de sa liste de signes, sans ajout.
+          </p>
+        </aside>
+
+        <aside class="conseils" aria-labelledby="accent-titre">
+          <h2 id="accent-titre">Deux couleurs + un accent</h2>
+          <p>
+            Plusieurs reels reçus le 30 décembre 2026 convergent sur le même principe,
+            complémentaire du 60-30-10&nbsp;: deux couleurs de base sobres posent l'ambiance,
+            une troisième couleur d'accent vive arrête le regard. Combinaisons citées
+            (noms de couleurs seulement, sans codes hex dans les sources)&nbsp;:
+          </p>
+          <ol>
+            <li><b>Paysagisme</b> — vert + grès, accents vert citron.</li>
+            <li><b>Extensions de maison</b> — anthracite + crème, touche d'orange.</li>
+            <li><b>Détailling auto</b> — bleu marine + argent, un peu de violet.</li>
+            <li><b>Pilates</b> — bordeaux + blanc chaud, rose vif.</li>
+            <li><b>Tech</b> — bleu nuit + bleu glace + bleu électrique, accent chartreuse.</li>
+            <li><b>Café</b> — brun caramel + lait d'avoine + rose fraise, accent olive.</li>
+            <li><b>Avocats</b> — sarcelle profond + bleu ardoise + pierre, accent orange brûlé.</li>
+            <li><b>Skincare</b> — terracotta + nude + doré, accent crème.</li>
+            <li><b>Rétro</b> — rose + noir, accent vert. <b>Gourmand</b> — bleu + marron, accent caramel.</li>
+            <li><b>Audacieux</b> — graphite + argent, accent violet électrique.</li>
+          </ol>
+          <p class="tool-source">Sources&nbsp;: Ben Knell, A.Song Studio, Lena Loves ecom, Mertifact et SmartDuke Technologies sur Facebook, reels du 30 décembre 2026.</p>
+        </aside>
+
       </section>
 
       <footer class="page">
@@ -486,7 +549,7 @@
           <i style="background:#0F4C75"></i><i style="background:#C8872B"></i>
           <i style="background:#6089C9"></i><i style="background:#B2501F"></i>
         </div>
-        <p>Quatorze palettes, un même principe&nbsp;: fond clair, texte foncé, un seul bouton qui attire l'œil.</p>
+        <p>Vingt palettes, un même principe&nbsp;: fond clair, texte foncé, un seul bouton qui attire l'œil.</p>
       </footer>
     </div>
 
@@ -683,6 +746,85 @@
             { label: "Texte du bouton sur jaune", value: 9.71, display: "9,71:1", verdict: "Excellent", ok: true }
           ],
           note: "Vert feuilles source <b>#6A994E</b> sur crème : <b>3,02:1</b>, insuffisant ; texte adapté <b>#3F612E</b>, vert source gardé en accent. Texte blanc sur jaune : <b>1,58:1</b>, à éviter."
+        }
+        ,
+        {
+          id: "veltro-espresso",
+          num: "15",
+          name: "Veltro espresso",
+          mood: "Éditorial et calme, crème et vert sapin, accent tomate.",
+          fond: "#EEE2CB", texte: "#1B4532", accent: "#EE4129", bouton: "#EE4129", boutonTexte: "#2B0D08",
+          source: { name: "GoExpoose", platform: "Facebook", url: "https://www.facebook.com/reel/1693767308779380/" },
+          ratios: [
+            { label: "Texte sur fond", value: 8.42, display: "8,42:1", verdict: "Excellent", ok: true },
+            { label: "Texte du bouton sur bouton", value: 4.66, display: "4,66:1", verdict: "Lisible", ok: true }
+          ],
+          note: "Source GoExpoose (60-30-10) : crème #EEE2CB, vert sapin #1B4532, rouge tomate #EE4129. Texte blanc sur tomate : 3,87:1, insuffisant ; texte du bouton adapté #2B0D08."
+        }        ,
+        {
+          id: "aether-nuit",
+          num: "16",
+          name: "Aether nuit",
+          mood: "Thème sombre, prune et soie titane, accent ambre.",
+          fond: "#2B1C33", texte: "#D9D3CC", accent: "#FF8C12", bouton: "#FF8C12", boutonTexte: "#1C1005",
+          source: { name: "GoExpoose", platform: "Facebook", url: "https://www.facebook.com/reel/1693767308779380/" },
+          ratios: [
+            { label: "Texte sur fond", value: 10.74, display: "10,74:1", verdict: "Excellent", ok: true },
+            { label: "Texte du bouton sur bouton", value: 8.01, display: "8,01:1", verdict: "Excellent", ok: true }
+          ],
+          note: "Source GoExpoose (60-30-10, thème sombre) : prune éclipse #2B1C33 en fond, soie titane #D9D3CC en texte, ambre #FF8C12 en accent. Texte blanc sur ambre : 2,33:1, à éviter."
+        }        ,
+        {
+          id: "kinetix-volt",
+          num: "17",
+          name: "Kinetix volt",
+          mood: "Sportif et électrique, lavande et indigo, accent volt.",
+          fond: "#8E7FE3", texte: "#1E1830", accent: "#C6FF24", bouton: "#C6FF24", boutonTexte: "#1E1830",
+          source: { name: "GoExpoose", platform: "Facebook", url: "https://www.facebook.com/reel/1693767308779380/" },
+          ratios: [
+            { label: "Texte sur fond", value: 5.12, display: "5,12:1", verdict: "Lisible", ok: true },
+            { label: "Texte du bouton sur bouton", value: 14.43, display: "14,43:1", verdict: "Excellent", ok: true }
+          ],
+          note: "Source GoExpoose (60-30-10) : lavande électrique #8E7FE3, indigo nuit #1E1830, vert volt #C6FF24. Texte blanc sur volt : 1,18:1, à éviter ; l'indigo donne 14,43:1."
+        }        ,
+        {
+          id: "polar-racing",
+          num: "18",
+          name: "Polar racing",
+          mood: "Léger comme l’air, blanc polaire et bleu glacier, accent rouge racing.",
+          fond: "#F1F3F4", texte: "#16324A", accent: "#9CC6E0", bouton: "#E4002B", boutonTexte: "#FFFFFF",
+          source: { name: "GoExpoose", platform: "Facebook", url: "https://www.facebook.com/reel/1674630197338761/" },
+          ratios: [
+            { label: "Texte sur fond", value: 11.87, display: "11,87:1", verdict: "Excellent", ok: true },
+            { label: "Texte du bouton sur bouton", value: 4.85, display: "4,85:1", verdict: "Lisible", ok: true }
+          ],
+          note: "Source GoExpoose (60-30-10) : blanc polaire #F1F3F4, bleu glacier #9CC6E0, rouge racing #E4002B. Le glacier ne passe pas en texte (1,63:1 sur fond) : texte adapté #16324A (glacier foncé), glacier gardé en accent décoratif."
+        }        ,
+        {
+          id: "desert-signal",
+          num: "19",
+          name: "Désert signal",
+          mood: "Rude et tout-terrain, sable et olive, accent jaune signal.",
+          fond: "#D8C3A0", texte: "#45482C", accent: "#5B5E3C", bouton: "#FFD21F", boutonTexte: "#2E2403",
+          source: { name: "GoExpoose", platform: "Facebook", url: "https://www.facebook.com/reel/1674630197338761/" },
+          ratios: [
+            { label: "Texte sur fond", value: 5.52, display: "5,52:1", verdict: "Lisible", ok: true },
+            { label: "Texte du bouton sur bouton", value: 10.58, display: "10,58:1", verdict: "Excellent", ok: true }
+          ],
+          note: "Source GoExpoose (60-30-10) : sable désert #D8C3A0, vert olive #5B5E3C, jaune signal #FFD21F. Olive source sur sable : 3,93:1, insuffisant ; texte adapté #45482C (olive foncé), olive source gardé en accent. Texte blanc sur jaune : 1,45:1, à éviter."
+        }        ,
+        {
+          id: "tempete-securite",
+          num: "20",
+          name: "Tempête sécurité",
+          mood: "Ferme et technique, gris tempête et noir mat, accent orange sécurité.",
+          fond: "#5A6068", texte: "#FFFFFF", accent: "#FF5F00", bouton: "#FF5F00", boutonTexte: "#1C1D20",
+          source: { name: "GoExpoose", platform: "Facebook", url: "https://www.facebook.com/reel/1674630197338761/" },
+          ratios: [
+            { label: "Texte sur fond", value: 6.35, display: "6,35:1", verdict: "Lisible", ok: true },
+            { label: "Texte du bouton sur bouton", value: 5.53, display: "5,53:1", verdict: "Lisible", ok: true }
+          ],
+          note: "Source GoExpoose (60-30-10) : gris tempête #5A6068 en fond, noir mat #1C1D20, orange sécurité #FF5F00. Noir sur gris : 2,65:1, insuffisant en texte ; texte adapté blanc, noir mat gardé pour le texte du bouton. Texte blanc sur orange : 3,05:1, à éviter."
         }
       ];
 

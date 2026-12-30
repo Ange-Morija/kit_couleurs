@@ -130,6 +130,60 @@
   --texte: #3F612E;
 }
 
+/* Veltro espresso — Éditorial et calme, crème et vert sapin, accent tomate */
+.palette-veltro-espresso {
+  --accent: #EE4129;
+  --bouton: #EE4129;
+  --bouton-texte: #2B0D08;
+  --fond: #EEE2CB;
+  --texte: #1B4532;
+}
+
+/* Aether nuit — Thème sombre, prune et soie titane, accent ambre */
+.palette-aether-nuit {
+  --accent: #FF8C12;
+  --bouton: #FF8C12;
+  --bouton-texte: #1C1005;
+  --fond: #2B1C33;
+  --texte: #D9D3CC;
+}
+
+/* Kinetix volt — Sportif et électrique, lavande et indigo, accent volt */
+.palette-kinetix-volt {
+  --accent: #C6FF24;
+  --bouton: #C6FF24;
+  --bouton-texte: #1E1830;
+  --fond: #8E7FE3;
+  --texte: #1E1830;
+}
+
+/* Polar racing — Léger comme l’air, blanc polaire et bleu glacier, accent rouge racing */
+.palette-polar-racing {
+  --accent: #9CC6E0;
+  --bouton: #E4002B;
+  --bouton-texte: #FFFFFF;
+  --fond: #F1F3F4;
+  --texte: #16324A;
+}
+
+/* Désert signal — Rude et tout-terrain, sable et olive, accent jaune signal */
+.palette-desert-signal {
+  --accent: #5B5E3C;
+  --bouton: #FFD21F;
+  --bouton-texte: #2E2403;
+  --fond: #D8C3A0;
+  --texte: #45482C;
+}
+
+/* Tempête sécurité — Ferme et technique, gris tempête et noir mat, accent orange sécurité */
+.palette-tempete-securite {
+  --accent: #FF5F00;
+  --bouton: #FF5F00;
+  --bouton-texte: #1C1D20;
+  --fond: #5A6068;
+  --texte: #FFFFFF;
+}
+
 /* Exemple d'utilisation */
 body { background: var(--fond); color: var(--texte); }
 .bouton { background: var(--bouton); color: var(--bouton-texte); }

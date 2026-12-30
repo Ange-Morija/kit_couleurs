@@ -1,5 +1,5 @@
 {
-  "description": "14 palettes de couleurs prêtes pour un site web, avec rôles 60/30/10, contrastes WCAG vérifiés et variables CSS copiables.",
+  "description": "20 palettes de couleurs prêtes pour un site web, avec rôles 60/30/10, contrastes WCAG vérifiés et variables CSS copiables.",
   "name": "Kit palettes web",
   "palettes": [
     {
@@ -251,6 +251,114 @@
       },
       "note": "Couleurs source : jaune maïs #F9C80E, crème #FFF4C2, paille #C9A66B, vert feuilles #6A994E. Vert source sur crème : 3,02:1, insuffisant ; texte adapté #3F612E (vert foncé), vert source gardé en accent. Texte blanc sur jaune : 1,58:1, à éviter.",
       "source": "https://facebook.com/reel/1167497509539931/"
+    },
+    {
+      "id": "veltro-espresso",
+      "name": "Veltro espresso",
+      "mood": "Éditorial et calme, crème et vert sapin, accent tomate",
+      "colors": {
+        "accent": "#EE4129",
+        "bouton": "#EE4129",
+        "bouton-texte": "#2B0D08",
+        "fond": "#EEE2CB",
+        "texte": "#1B4532"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 4.66,
+        "texte_sur_fond": 8.42
+      },
+      "note": "Source GoExpoose (60-30-10) : crème #EEE2CB, vert sapin #1B4532, rouge tomate #EE4129. Texte blanc sur tomate : 3,87:1, insuffisant ; texte du bouton adapté #2B0D08.",
+      "source": "https://www.facebook.com/reel/1693767308779380/"
+    },
+    {
+      "id": "aether-nuit",
+      "name": "Aether nuit",
+      "mood": "Thème sombre, prune et soie titane, accent ambre",
+      "colors": {
+        "accent": "#FF8C12",
+        "bouton": "#FF8C12",
+        "bouton-texte": "#1C1005",
+        "fond": "#2B1C33",
+        "texte": "#D9D3CC"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 8.01,
+        "texte_sur_fond": 10.74
+      },
+      "note": "Source GoExpoose (60-30-10, thème sombre) : prune éclipse #2B1C33 en fond, soie titane #D9D3CC en texte, ambre #FF8C12 en accent. Texte blanc sur ambre : 2,33:1, à éviter.",
+      "source": "https://www.facebook.com/reel/1693767308779380/"
+    },
+    {
+      "id": "kinetix-volt",
+      "name": "Kinetix volt",
+      "mood": "Sportif et électrique, lavande et indigo, accent volt",
+      "colors": {
+        "accent": "#C6FF24",
+        "bouton": "#C6FF24",
+        "bouton-texte": "#1E1830",
+        "fond": "#8E7FE3",
+        "texte": "#1E1830"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 14.43,
+        "texte_sur_fond": 5.12
+      },
+      "note": "Source GoExpoose (60-30-10) : lavande électrique #8E7FE3, indigo nuit #1E1830, vert volt #C6FF24. Texte blanc sur volt : 1,18:1, à éviter ; l'indigo donne 14,43:1.",
+      "source": "https://www.facebook.com/reel/1693767308779380/"
+    },
+    {
+      "id": "polar-racing",
+      "name": "Polar racing",
+      "mood": "Léger comme l’air, blanc polaire et bleu glacier, accent rouge racing",
+      "colors": {
+        "accent": "#9CC6E0",
+        "bouton": "#E4002B",
+        "bouton-texte": "#FFFFFF",
+        "fond": "#F1F3F4",
+        "texte": "#16324A"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 4.85,
+        "texte_sur_fond": 11.87
+      },
+      "note": "Source GoExpoose (60-30-10) : blanc polaire #F1F3F4, bleu glacier #9CC6E0, rouge racing #E4002B. Le glacier ne passe pas en texte (1,63:1 sur fond) : texte adapté #16324A (glacier foncé), glacier gardé en accent décoratif.",
+      "source": "https://www.facebook.com/reel/1674630197338761/"
+    },
+    {
+      "id": "desert-signal",
+      "name": "Désert signal",
+      "mood": "Rude et tout-terrain, sable et olive, accent jaune signal",
+      "colors": {
+        "accent": "#5B5E3C",
+        "bouton": "#FFD21F",
+        "bouton-texte": "#2E2403",
+        "fond": "#D8C3A0",
+        "texte": "#45482C"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 10.58,
+        "texte_sur_fond": 5.52
+      },
+      "note": "Source GoExpoose (60-30-10) : sable désert #D8C3A0, vert olive #5B5E3C, jaune signal #FFD21F. Olive source sur sable : 3,93:1, insuffisant ; texte adapté #45482C (olive foncé), olive source gardé en accent. Texte blanc sur jaune : 1,45:1, à éviter.",
+      "source": "https://www.facebook.com/reel/1674630197338761/"
+    },
+    {
+      "id": "tempete-securite",
+      "name": "Tempête sécurité",
+      "mood": "Ferme et technique, gris tempête et noir mat, accent orange sécurité",
+      "colors": {
+        "accent": "#FF5F00",
+        "bouton": "#FF5F00",
+        "bouton-texte": "#1C1D20",
+        "fond": "#5A6068",
+        "texte": "#FFFFFF"
+      },
+      "contrast": {
+        "bouton_texte_sur_bouton": 5.53,
+        "texte_sur_fond": 6.35
+      },
+      "note": "Source GoExpoose (60-30-10) : gris tempête #5A6068 en fond, noir mat #1C1D20, orange sécurité #FF5F00. Noir sur gris : 2,65:1, insuffisant en texte ; texte adapté blanc, noir mat gardé pour le texte du bouton. Texte blanc sur orange : 3,05:1, à éviter.",
+      "source": "https://www.facebook.com/reel/1674630197338761/"
     }
   ],
   "roles": {
