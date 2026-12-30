@@ -6,8 +6,8 @@
     <meta name="color-scheme" content="light dark" />
     <meta name="description" content="20 palettes de couleurs prêtes pour un site web : aperçu en situation, codes hex à copier, contrastes WCAG vérifiés et variables CSS, selon la règle 60-30-10." />
     <meta name="robots" content="index, follow" />
-    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e7ebe2" />
-    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101613" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fff6e9" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#17102b" />
     <link rel="canonical" href="https://ange-morija.github.io/kit_couleurs/" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="fr_FR" />
@@ -32,7 +32,7 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
     <script>
       /* Thème mémorisé appliqué avant le premier rendu (pas de flash) */
       (function(){try{var t=localStorage.getItem("kit-theme");if(t==="dark"||t==="light"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();
@@ -578,6 +578,259 @@
         .wrap { width: min(1240px, 100%); }
         body { font-size: 17px; }
       }
+
+      /* ============================================================
+         Refonte visuelle 2026-12-30 — direction « templates de site
+         Canva » (inspiration de codes, code et formes originaux) :
+         hero dégradé vif + blobs, display très gras, badges stickers
+         inclinés, boutons pilule épais, cartes chunky à ombres
+         franches, sections colorées alternées. Contrastes du chrome
+         calculés (texte hero #fff7e8 : 13,11:1 sur #3d1f4e, 7,81:1
+         sur #6c3a7a, 7,20:1 sur #8b3a2b, 5,69:1 sur #2f6f3e).
+         ============================================================ */
+      :root {
+        --bg: #fff6e9; --panel: #ffffff; --panel-2: #fff1dc;
+        --ink: #241432; --muted: #5a4a6b;
+        --line: rgba(36, 20, 50, 0.30);
+        --code-bg: #241432; --code-ink: #e3f0dd;
+        --focus: #9a4a00;
+        --border-strong: #241432;
+        --tint-a: #fff1dc; --tint-b: #efe7fb; --tint-c: #e4f3dc;
+        --shadow-soft: rgba(36, 20, 50, 0.22);
+      }
+      :root[data-theme="dark"] {
+        --bg: #17102b; --panel: #241a3e; --panel-2: #2e2148;
+        --ink: #fff6e9; --muted: #d8cde8;
+        --line: rgba(255, 246, 233, 0.34);
+        --code-bg: #0f0a1f; --code-ink: #ddefd3;
+        --focus: #f9c80e;
+        --border-strong: #d8cde8;
+        --tint-a: #33241f; --tint-b: #2e2148; --tint-c: #1e3328;
+        --shadow-soft: rgba(0, 0, 0, 0.45);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --bg: #17102b; --panel: #241a3e; --panel-2: #2e2148;
+          --ink: #fff6e9; --muted: #d8cde8;
+          --line: rgba(255, 246, 233, 0.34);
+          --code-bg: #0f0a1f; --code-ink: #ddefd3;
+          --focus: #f9c80e;
+          --border-strong: #d8cde8;
+          --tint-a: #33241f; --tint-b: #2e2148; --tint-c: #1e3328;
+          --shadow-soft: rgba(0, 0, 0, 0.45);
+        }
+      }
+      ::selection { background: #f9c80e; color: #2e2403; }
+      /* Display gras même si Archivo Black ne charge pas : repli Archivo 800 */
+      .brand, .hero h1, .rule h2, .alert h2, .pal-num, .pal-head h2, .block-title,
+      .section-head h2, .tools h2, .conseils h2 { font-weight: 800; }
+      .skip-link { background: #f9c80e; color: #2e2403; border: 3px solid #241432; box-shadow: 4px 4px 0 #241432; }
+      button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, pre:focus-visible {
+        outline: 3px solid var(--focus); outline-offset: 3px;
+      }
+
+      /* ---------- Topbar chunky ---------- */
+      .topbar { background: color-mix(in srgb, var(--bg) 92%, transparent); border-bottom: 3px solid var(--border-strong); }
+      .brand { font-family: "Archivo Black", "Archivo", sans-serif; text-transform: uppercase; letter-spacing: 0.01em; font-size: 15px; }
+      .brand i { width: 18px; height: 18px; border: 2px solid var(--border-strong); border-radius: 6px; }
+      .main-nav a { border: 2.5px solid transparent; font-weight: 700; }
+      .main-nav a:hover { background: var(--panel); border-color: var(--border-strong); }
+      .main-nav a[aria-current="true"] { background: #6c3a7a; color: #ffffff; border-color: var(--border-strong); box-shadow: 3px 3px 0 var(--shadow-soft); }
+      .icon-btn { border: 2.5px solid var(--border-strong); box-shadow: 3px 3px 0 var(--shadow-soft); font-weight: 700; }
+      .icon-btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--shadow-soft); }
+      .progress { height: 5px; }
+      .progress span { background: linear-gradient(90deg, #f28c28, #6c3a7a, #2f6f3e); }
+
+      /* ---------- Hero ---------- */
+      header.intro { padding: clamp(20px, 4vw, 36px) 0 8px; }
+      .hero {
+        position: relative; overflow: hidden; isolation: isolate;
+        border: 3px solid var(--border-strong);
+        border-radius: clamp(28px, 6vw, 44px);
+        padding: clamp(30px, 6vw, 64px) clamp(20px, 5vw, 56px);
+        background: linear-gradient(118deg, #3d1f4e 0%, #6c3a7a 42%, #8b3a2b 78%, #2f6f3e 128%);
+        color: #fff7e8;
+        box-shadow: 10px 10px 0 #f28c28;
+      }
+      .hero-blob { position: absolute; z-index: 0; pointer-events: none; }
+      .hero-blob-1 { width: 300px; height: 300px; right: -170px; top: -180px; background: #f28c28;
+        border-radius: 58% 42% 55% 45% / 48% 56% 44% 52%; }
+      .hero-blob-2 { width: 240px; height: 240px; left: -130px; bottom: -150px; background: #30dc97;
+        border-radius: 45% 55% 48% 52% / 56% 44% 58% 42%; }
+      .hero-blob-3 { width: 74px; height: 74px; right: 9%; bottom: -34px; background: #f9c80e; border-radius: 50%; }
+      .hero-ring { position: absolute; z-index: 0; pointer-events: none; width: 120px; height: 120px;
+        right: 6%; top: 12%; border: 14px solid rgba(249, 200, 14, 0.55); border-radius: 50%; }
+      .hero-inner { position: relative; z-index: 1; }
+      .hero-badge {
+        display: inline-flex; align-items: center; gap: 8px; margin: 0 0 24px;
+        background: #f9c80e; color: #2e2403; font-weight: 800; font-size: 15px;
+        padding: 10px 20px; border: 3px solid #241432; border-radius: 999px;
+        transform: rotate(-4deg); box-shadow: 4px 4px 0 #241432;
+      }
+      .hero h1 {
+        font-family: "Archivo Black", "Archivo", sans-serif; font-weight: 800;
+        font-size: clamp(46px, 11.5vw, 106px); line-height: 0.96;
+        text-transform: uppercase; letter-spacing: 0.005em; margin: 0 0 20px; max-width: 9em;
+      }
+      .hero h1 em { font-style: normal; color: #ffd21f; }
+      .hero .lede { color: #fff7e8; font-size: clamp(17px, 4.4vw, 21px); max-width: 36em; margin: 0; }
+      .hero .lede strong { color: #ffd21f; }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
+      .hero-btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        min-height: 58px; padding: 14px 28px; border-radius: 999px;
+        border: 3px solid #241432; box-shadow: 0 6px 0 #241432;
+        font-weight: 800; font-size: 16.5px; text-decoration: none;
+        transition: transform 0.12s ease, box-shadow 0.12s ease;
+      }
+      .hero-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 0 #241432; }
+      .hero-btn:active { transform: translateY(3px); box-shadow: 0 3px 0 #241432; }
+      .hero-btn-1 { background: #f28c28; color: #2b1608; }
+      .hero-btn-2 { background: #f9e4c8; color: #3d1f4e; }
+      .hero-btn-3 { background: #30dc97; color: #0f2e1f; }
+      .hero a:focus-visible { outline-color: #ffd21f; }
+
+      /* ---------- Règle + alerte ---------- */
+      .intro-grid { margin-top: clamp(26px, 5vw, 40px); }
+      .rule, .alert { border: 2.5px solid var(--border-strong); border-radius: 28px; padding: 22px 24px 24px; }
+      .rule { box-shadow: 7px 7px 0 #6c3a7a; }
+      .alert { border-color: var(--border-strong); box-shadow: 7px 7px 0 #f28c28; }
+      .rule h2, .alert h2 { font-family: "Archivo Black", "Archivo", sans-serif; font-weight: 800; font-size: 20px; text-transform: uppercase; }
+      .rule-bar { height: 42px; border: 2.5px solid var(--border-strong); border-radius: 999px; }
+      .rule-bar span { font-size: 15px; font-weight: 800; }
+
+      /* ---------- Chips + jump + finder ---------- */
+      nav.chips { gap: 12px; margin-top: 30px; }
+      nav.chips a {
+        min-height: 56px; border: 2.5px solid var(--border-strong); font-weight: 700;
+        box-shadow: 4px 4px 0 var(--shadow-soft);
+        transition: transform 0.12s ease, box-shadow 0.12s ease;
+      }
+      nav.chips a:nth-child(3n+1) { box-shadow: 4px 4px 0 #f28c28; }
+      nav.chips a:nth-child(3n+2) { box-shadow: 4px 4px 0 #6c3a7a; }
+      nav.chips a:nth-child(3n) { box-shadow: 4px 4px 0 #2f6f3e; }
+      nav.chips a:hover { transform: translate(-1px, -2px); }
+      .chip-dots i { width: 18px; height: 18px; border: 2px solid var(--border-strong); }
+      .jump { margin-top: 18px; }
+      .jump a {
+        min-height: 58px; background: #6c3a7a; color: #ffffff; font-weight: 800; font-size: 16px;
+        border: 3px solid var(--border-strong); box-shadow: 0 6px 0 var(--shadow-soft);
+      }
+      .finder { margin-top: 26px; border: 2.5px solid var(--border-strong); border-radius: 28px;
+        padding: 20px 22px; box-shadow: 7px 7px 0 #2f6f3e; }
+      .finder label { font-weight: 800; }
+      .finder input, .finder select { border: 2.5px solid var(--border-strong); border-radius: 999px;
+        min-height: 54px; padding: 12px 20px; background: var(--panel); }
+      .reset-btn { min-height: 54px; padding: 12px 24px; background: #f9c80e; color: #2e2403;
+        border: 2.5px solid #241432; box-shadow: 0 4px 0 #241432; font-weight: 800; }
+      .reset-btn:active { transform: translateY(2px); box-shadow: 0 2px 0 #241432; }
+      kbd { border: 2px solid var(--border-strong); border-bottom-width: 3.5px; border-radius: 8px; }
+
+      /* ---------- Cartes palettes chunky ---------- */
+      section.palette {
+        border: 2.5px solid var(--border-strong); border-radius: 36px;
+        background: var(--tint-a); box-shadow: 9px 9px 0 #f28c28;
+        margin-top: clamp(34px, 6vw, 56px);
+      }
+      #palettes section.palette:nth-child(3n+2), #nouvelles section.palette:nth-child(3n+2) {
+        background: var(--tint-b); box-shadow: 9px 9px 0 #6c3a7a;
+      }
+      #palettes section.palette:nth-child(3n), #nouvelles section.palette:nth-child(3n) {
+        background: var(--tint-c); box-shadow: 9px 9px 0 #2f6f3e;
+      }
+      .pal-head { align-items: center; gap: 12px 16px; }
+      .pal-num {
+        font-family: "Archivo Black", "Archivo", sans-serif; font-size: 15px;
+        background: #f9c80e; color: #2e2403; border: 2.5px solid #241432;
+        padding: 7px 16px; transform: rotate(-3deg); box-shadow: 3px 3px 0 #241432;
+      }
+      .pal-head h2 {
+        font-family: "Archivo Black", "Archivo", sans-serif; font-weight: 800;
+        font-size: clamp(32px, 8vw, 54px); text-transform: uppercase; line-height: 1.02;
+      }
+      .pal-mood { font-size: 16.5px; }
+      .anchor-link { opacity: 1; color: var(--ink); background: var(--panel);
+        border: 2.5px solid var(--border-strong); box-shadow: 3px 3px 0 var(--shadow-soft); }
+      .source-link { border: 2.5px solid var(--border-strong); background: var(--panel);
+        box-shadow: 3px 3px 0 var(--shadow-soft); font-weight: 700; min-height: 48px; }
+      .preview { border: 2.5px solid var(--border-strong); border-radius: 26px;
+        box-shadow: 6px 6px 0 var(--shadow-soft); }
+      .pv-title { font-family: "Archivo", sans-serif; font-weight: 800; letter-spacing: -0.01em; }
+      .pv-btn { border: 2.5px solid rgba(0,0,0,0.28); box-shadow: 0 4px 0 rgba(0,0,0,0.28); }
+      .pv-btn-ghost { border-width: 2.5px; }
+      .pv-card { border-width: 2px; border-radius: 18px; }
+      .pv-badge { border-width: 2px; }
+      .roles-bar { height: 30px; border: 2.5px solid var(--border-strong); border-radius: 999px; }
+      .block-title { font-family: "Archivo Black", "Archivo", sans-serif; font-weight: 800;
+        font-size: 17px; text-transform: uppercase; letter-spacing: 0.02em; }
+      .swatch { background: var(--panel); border: 2.5px solid var(--border-strong); border-radius: 22px;
+        box-shadow: 4px 4px 0 var(--shadow-soft); padding: 12px; }
+      .swatch .chip { height: 56px; border: 2px solid rgba(0,0,0,0.22); border-radius: 14px; }
+      .verdict { border: 2px solid currentColor; font-weight: 800; }
+      .gauge { height: 12px; border: 2px solid var(--border-strong); background: var(--panel); }
+      pre { border: 2.5px solid var(--border-strong); border-radius: 22px; box-shadow: 5px 5px 0 var(--shadow-soft); }
+      .copy-css { border: 2.5px solid var(--border-strong); box-shadow: 0 6px 0 var(--shadow-soft);
+        min-height: 60px; font-weight: 800; }
+      .copy-css:active { transform: translateY(3px); box-shadow: 0 3px 0 var(--shadow-soft); }
+
+      /* ---------- Bande inspirations ---------- */
+      .section-head {
+        margin-top: clamp(56px, 9vw, 84px); padding: clamp(28px, 5vw, 48px) clamp(20px, 5vw, 44px);
+        background: linear-gradient(120deg, #1e4d2b 0%, #2f6f3e 58%, #4e8a3c 132%);
+        color: #ffffff; border: 2.5px solid var(--border-strong); border-radius: 36px;
+        box-shadow: 9px 9px 0 #f9c80e;
+      }
+      .section-head h2 { font-family: "Archivo Black", "Archivo", sans-serif; font-weight: 800;
+        font-size: clamp(34px, 8.5vw, 62px); text-transform: uppercase; line-height: 1.02; }
+      .section-head h2 em { font-style: normal; color: #ffd21f; }
+      .section-head > p { color: #eaf6e3; }
+      .section-head nav.chips { margin-top: 26px; }
+      .section-head nav.chips a { background: var(--panel); color: var(--ink); }
+
+      /* ---------- Outils / conseils / accent ---------- */
+      .tools, .conseils { border: 2.5px solid var(--border-strong); border-radius: 36px; margin-top: clamp(40px, 7vw, 64px); }
+      .tools { background: var(--tint-c); box-shadow: 9px 9px 0 #2f6f3e; }
+      #conseils { background: var(--tint-b); box-shadow: 9px 9px 0 #6c3a7a; }
+      #accent { background: var(--tint-a); box-shadow: 9px 9px 0 #f28c28; }
+      .tools h2, .conseils h2 { font-family: "Archivo Black", "Archivo", sans-serif; font-weight: 800;
+        font-size: clamp(28px, 7vw, 42px); text-transform: uppercase; line-height: 1.05; }
+      .tool { background: var(--panel); border: 2.5px solid var(--border-strong); border-radius: 22px;
+        box-shadow: 4px 4px 0 var(--shadow-soft); }
+      .conseils ol { padding-left: 2.4em; gap: 12px 44px; }
+      .conseils li { background: var(--panel); border: 2.5px solid var(--border-strong); border-radius: 18px;
+        padding: 13px 16px; box-shadow: 3px 3px 0 var(--shadow-soft); }
+      .conseils li::marker { font-family: "Archivo Black", "Archivo", sans-serif; color: var(--ink); }
+
+      /* ---------- Pied de page, divers ---------- */
+      footer.page {
+        margin-top: clamp(56px, 9vw, 84px); background: #3d1f4e; color: #f2ebd3;
+        border: 2.5px solid var(--border-strong); border-radius: 36px;
+        box-shadow: 9px 9px 0 #f28c28; padding: clamp(30px, 5vw, 44px) clamp(20px, 5vw, 40px);
+      }
+      footer.page p { max-width: 46em; margin-inline: auto; }
+      footer.page nav a { color: #ffd21f; font-weight: 700; }
+      footer.page .dots i { width: 18px; height: 18px; border: 2.5px solid #f2ebd3; }
+      .empty-state { border: 3px dashed var(--border-strong); border-radius: 28px; background: var(--panel); font-weight: 700; }
+      .to-top { width: 56px; height: 56px; background: #f28c28; color: #2b1608;
+        border: 3px solid #241432; box-shadow: 0 5px 0 #241432; }
+      .toast { border: 2.5px solid var(--border-strong); font-weight: 700; }
+
+      @media (max-width: 559px) {
+        .hero { box-shadow: 6px 6px 0 #f28c28; }
+        .hero-btn { flex: 1 1 100%; }
+        .hero-ring { display: none; }
+        section.palette, .section-head, .tools, .conseils, footer.page { box-shadow: 6px 6px 0 var(--shadow-soft); }
+        #palettes section.palette:nth-child(3n+1), #nouvelles section.palette:nth-child(3n+1) { box-shadow: 6px 6px 0 #f28c28; }
+        #palettes section.palette:nth-child(3n+2), #nouvelles section.palette:nth-child(3n+2) { box-shadow: 6px 6px 0 #6c3a7a; }
+        #palettes section.palette:nth-child(3n), #nouvelles section.palette:nth-child(3n) { box-shadow: 6px 6px 0 #2f6f3e; }
+        .section-head { box-shadow: 6px 6px 0 #f9c80e; }
+        .tools { box-shadow: 6px 6px 0 #2f6f3e; }
+        #conseils { box-shadow: 6px 6px 0 #6c3a7a; }
+        #accent, footer.page { box-shadow: 6px 6px 0 #f28c28; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .hero-btn:hover, nav.chips a:hover, .icon-btn:active, .reset-btn:active, .copy-css:active { transform: none; }
+      }
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
         * { transition: none !important; }
@@ -611,13 +864,27 @@
     </div>
     <div class="wrap" id="haut">
       <header class="intro">
-        <h1>Kit palettes <em>web</em></h1>
-        <p class="lede">
-          Vingt ambiances prêtes à appliquer à un site&nbsp;: les quatre palettes légumes d'origine,
-          plus seize inspirations repérées sur Facebook et Instagram. Pour chacune&nbsp;: un aperçu en situation,
-          les codes hex à copier d'un toucher, les contrastes vérifiés et les variables CSS à coller
-          dans ton code. <strong>Choisis-en une, copie, colle&nbsp;: c'est en place.</strong>
-        </p>
+        <div class="hero">
+          <span class="hero-blob hero-blob-1" aria-hidden="true"></span>
+          <span class="hero-blob hero-blob-2" aria-hidden="true"></span>
+          <span class="hero-blob hero-blob-3" aria-hidden="true"></span>
+          <span class="hero-ring" aria-hidden="true"></span>
+          <div class="hero-inner">
+            <p class="hero-badge"><span aria-hidden="true">★</span> 20 palettes prêtes à copier</p>
+            <h1>Kit palettes <em>web</em></h1>
+            <p class="lede">
+              Vingt ambiances prêtes à appliquer à un site&nbsp;: les quatre palettes légumes d'origine,
+              plus seize inspirations repérées sur Facebook et Instagram. Pour chacune&nbsp;: un aperçu en situation,
+              les codes hex à copier d'un toucher, les contrastes vérifiés et les variables CSS à coller
+              dans ton code. <strong>Choisis-en une, copie, colle&nbsp;: c'est en place.</strong>
+            </p>
+            <div class="hero-actions">
+              <a class="hero-btn hero-btn-1" href="#legumes">Voir les palettes ↓</a>
+              <a class="hero-btn hero-btn-2" href="#inspirations">Inspirations</a>
+              <a class="hero-btn hero-btn-3" href="#finder">Chercher une couleur</a>
+            </div>
+          </div>
+        </div>
 
         <div class="intro-grid">
           <div class="rule">

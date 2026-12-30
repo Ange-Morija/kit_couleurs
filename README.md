@@ -15,6 +15,8 @@ Le site est responsive (mobile d'abord, testé de 320 à 1440 px, aucun déborde
 
 Navigation et repères : barre de navigation fixe avec liens d'ancre vers les sections (Légumes, Inspirations, Outils, Conseils, Deux couleurs + accent), section active repérée au scroll, menu mobile, barre de progression de lecture et retour en haut. Recherche de palette par nom ou code hex (raccourci `/`), filtres par ambiance (fond clair/sombre, tons chauds/froids) avec compteur de résultats, lien direct partageable par palette (bouton `#` sur chaque carte, copie l'URL), bascule thème clair/sombre mémorisée localement en plus de `prefers-color-scheme`, et pied de page complet (sections, repo, données, sources, date de mise à jour).
 
+Refonte visuelle du 30 décembre 2026, dans l'esprit des templates de site Canva (inspiration de direction, code et formes originaux, aucun asset copié) : hero dégradé vif violet/orange/vert tiré des palettes du kit avec formes organiques décoratives, très grande typographie display (Archivo Black), badge « sticker » incliné, boutons pilule épais, cartes palettes chunky à coins très arrondis et ombres franches colorées, sections aux fonds colorés alternés, chips et recherche en pilules épaisses. Contenu, palettes, hex, contrastes et fonctionnalités inchangés ; contrastes du nouveau chrome calculés (texte du hero ≥ 5,69:1 sur chaque arrêt du dégradé), thème sombre et `prefers-reduced-motion` conservés.
+
 ## La règle 60 – 30 – 10
 
 - **60 % fond** : la couleur la plus claire, partout, pour que le site respire.
